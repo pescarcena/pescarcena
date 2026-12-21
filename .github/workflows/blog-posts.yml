@@ -1,0 +1,22 @@
+# Actualiza la sección "Latest from the blog" del README con el RSS de pescarcena.com
+name: Latest blog posts
+
+on:
+  schedule:
+    - cron: "0 12 * * *" # todos los días a las 12:00 UTC (07:00 Lima)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-readme:
+    runs-on: ubuntu-latest
+    steps:
+      # Acciones fijadas por SHA (supply chain): el comentario indica la versión
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: gautamkrishnar/blog-post-workflow@7d88c6958c21b0d0032567cd37f0eb93f1afce8b # 1.9.8
+        with:
+          feed_list: "https://pescarcena.com/en/index.xml"
+          max_post_count: 5
+          commit_message: "docs: update latest blog posts"
