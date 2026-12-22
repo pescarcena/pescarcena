@@ -76,11 +76,11 @@ I'm **Paul**, a **Full-Stack, Cloud & DevOps engineer** from **Lima, Perú 🇵�
 ## ✍️ Latest from the blog
 
 <!-- BLOG-POST-LIST:START -->
+- [Post-quantum certificates in Kubernetes: where we stand today](https://pescarcena.com/en/posts/kubernetes-post-quantum-certificates/)
+- [Field-level encryption in Apollo Router with a Go coprocessor](https://pescarcena.com/en/posts/apollo-router-field-level-encryption/)
 - [The talk I didn&#39;t give at KCD 2026: LLM observability and security](https://pescarcena.com/en/posts/llm-observability-security-kubernetes/)
 - [KCD Peru 2026: From YAML to Natural Language with Backstage, AI and Kubernetes](https://pescarcena.com/en/posts/kcd-peru-2026-ai-platform/)
 - [Scan Your Images: Vulnerabilities, Trivy and Orca Security](https://pescarcena.com/en/posts/image-scanning-trivy-orca/)
-- [KEDA: Event-Driven Autoscaling in Kubernetes &lpar;and Scaling to Zero&rpar;](https://pescarcena.com/en/posts/kubernetes-keda/)
-- [Apollo Router on Kubernetes: Install It Locally with kind and Put It to the Test](https://pescarcena.com/en/posts/apollo-router-kind/)
 <!-- BLOG-POST-LIST:END -->
 
 <p align="right"><a href="https://pescarcena.com/en/posts/">➡️ More posts</a></p>
